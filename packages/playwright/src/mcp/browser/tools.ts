@@ -32,6 +32,11 @@ import tabs from './tools/tabs';
 import tracing from './tools/tracing';
 import wait from './tools/wait';
 import verify from './tools/verify';
+import content from './tools/content';
+import textcontent from './tools/textcontent';
+import innertext from './tools/innertext';
+import innerhtml from './tools/innerhtml';
+import attribute from './tools/attribute';
 
 import type { Tool } from './tools/tool';
 import type { FullConfig } from './config';
@@ -55,6 +60,11 @@ export const browserTools: Tool<any>[] = [
   ...tracing,
   ...wait,
   ...verify,
+  ...content,
+  ...textcontent,
+  ...innertext,
+  ...innerhtml,
+  ...attribute,
 ];
 
 export function filteredTools(config: FullConfig) {
